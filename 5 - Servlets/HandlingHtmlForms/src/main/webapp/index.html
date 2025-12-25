@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form Exercise</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <link rel="stylesheet" type="text/css" href="resources/styles.css"/>
+        <script type="text/javascript" src="resources/functions.js"></script>
+    </head>
+    <body>
+        <!-- We are sending the object "this". The entire object of type "form" html -->
+        <form name="form1" action="/HandlingHtmlForms/Servlet" method="post" onsubmit="return validateForm(this)">
+            <input type="hidden" name="hidden" value="hiddenValue" />
+
+            <table width="200" id="emphasis-column">
+                <caption>Data Registration Form</caption>
+                <tr>
+                    <td class="column">User: (*)</td>
+                    <td>
+                        <input class="default" type="text" name="user" value="Type a username" onfocus="this.select()" />
+                    </td>
+                </tr>
+                <tr>
+                    <td class="column">Password: (*)</td>
+                    <td>
+                        <input class="default" type="password" name="password" onfocus="this.select()" />
+                    </td>
+                </tr>
+                <tr>
+                    <td class="column">Internet technologies: (*)</td>
+                    <!<!-- https://www.w3schools.com/html/html_entities.asp#:~:text=A%20commonly%20used%20HTML%20entity,break%20into%20a%20new%20line). -->
+                    <td>
+                        Java <input type="checkbox" name="technology" value="java">
+                        &nbsp;&nbsp;&nbsp;
+                        .Net <input type="checkbox" name="technology" value="net">
+                        &nbsp;&nbsp;&nbsp;
+                        Php <input type="checkbox" name="technology" value="php">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="column">Gender: (*)</td>
+                    <td>
+                        Male <input type="radio" name="gender" value="male">
+                        &nbsp;&nbsp;&nbsp;
+                        Female <input type="radio" name="gender" value="female">
+                    </td>
+                </tr>
+                <tr>
+                    <td class="column">Occupation: (*)</td>
+                    <td>
+                        <select name="occupation" class="default">
+                            <option value="" >Choose an option</option>
+                            <option value="1" >Teacher</option>
+                            <option value="2" >Engineer</option>
+                            <option value="3" >Retired</option>
+                            <option value="4" >Other</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="column">Favorite Dubstep Subgenre: </td>
+                    <td>
+                        <select name="music" multiple class="default">
+                            <option value="melodic_dubstep" >Melodic Dubstep</option>
+                            <option value="riddim_dubstep" >Riddim Dubstep</option>
+                            <option value="deathstep" >Deathstep</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="column">Comments: </td>
+                    <td>
+                        <textarea name="comments" cols="30" rows="2" class="default" onfocus="this.select()">
+                            Write any comment
+                        </textarea>
+                    </td>
+                </tr>
+                <tr style="text-align: center">
+                    <td>
+                        <input type="reset" value="Clean" class="default">
+                    </td>
+                    <td>
+                        <input type="submit" value="Send" class="default">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>

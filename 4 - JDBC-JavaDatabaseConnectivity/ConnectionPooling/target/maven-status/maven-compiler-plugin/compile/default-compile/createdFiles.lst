@@ -1,0 +1,10 @@
+test/PeopleManagementTest.class
+data/PersonDAO.class
+test/TestPostgreSqlJDBC.class
+data/UserDaoJDBC.class
+data/DatabaseConnection.class
+domain/UserDTO.class
+data/PersonDaoJDBC.class
+data/UserDAO.class
+domain/PersonDTO.class
+test/UsersManagementTest.class

@@ -1,0 +1,46 @@
+How to install Oracle Java (jdk-15.0.2 - Not OpenJDK)?
+
+First, click in the following link: https://www.solvetic.com/tutoriales/article/8641-desinstalar-java-en-linux/
+Be sure you have removed all java packages that the console showed you.
+
+After that, click here: https://www.globalmentoring.com.mx/software/jdk15/index.html
+You have to download the Debian package (.deb) and then install it using "dpkg -i <package_name>
+
+Ok, I forgot one think, to do the installation and configuration you have to follow this tutorial STEP-BY-STEP: 
+https://www.youtube.com/watch?v=zDxXaByZdeI&t=60s&ab_channel=ManuelCabreraCaballero
+
+Don't worry about it if the tutorial doesn't work very well, to solve that, update java alternaives in linux:
+https://openwebinars.net/blog/como-instalar-java-jdk-en-ubuntu-linux/
+
+To sum up: sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk-15.0.2/bin/java 1
+
+That's it =) This installation works on Freshly Installed Linux Mint > 20 (versión).
+
+Commands used without any order (most of the ones i remember using):
+sudo dpkg --list | grep -i jre
+sudo apt remove default-jre
+sudo apt remove default-jre-headless openjdk-11-jre:amd64 openjdk-11-jre-headless:amd64
+sudo apt autoremove default-jre-headless openjdk-11-jre:amd64 openjdk-11-jre-headless:amd64
+/usr/lib/jvm/jdk-15.0.2/bin/java --version
+export PATH=$PATH:/usr/lib/jvm/jdk-15.0.2/bin/
+                  /usr/lib/jvm/jdk-21.0.5-oracle-x64/bin/java
+                  /usr/lib/jvm/jdk-21.0.5/bin/java 
+
+echo $PATH
+nano ~/.bashrc
+source ~/.bashrc
+sudo update-alternatives --config java
+sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk-15.0.2/bin/java 1
+                                                      
+ls -la /usr/lib/jvm
+ls -la /usr/lib/jvm/jdk-15.0.2
+ls -la /usr/lib/jvm/jdk-15.0.2/bin
+sudo dpkg -i jdk-15.0.2_linux-x64_bin.deb
+
+
+
+
+This is me from 10/31/2024. The previous notes were made on Tue Aug 08 2023 14:48:09. The easiest way is to install the ".deb" packages and then follow the following tutorial to have multiple versions of java: https://youtu.be/0NrQePPCQC8?si=LfB7JyFyhoQVTu3x
+The installation of the ".deb" will do everything automatically and the only thing you would do would be to execute the following command: sudo update-alternatives --config java
+When you change versions, wait a few seconds and open other terminals to check if the Java version has changed.
+
